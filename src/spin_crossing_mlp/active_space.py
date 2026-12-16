@@ -11,10 +11,10 @@ Recipe (the start of every own-geometry label in the paper):
 
 Two choice rules are available:
 
-* ``rule="paper"`` (default) reproduces the labels of the paper. It takes (4 - n_somo) occupied Fe 3d orbitals.
+* ``rule="paper"`` (default) is the rule of the own-geometry start of every label in the paper. It takes (4 - n_somo) occupied Fe 3d orbitals.
   For the singlet that gives 5 doubly occupied orbitals, as the 10 active electrons need. For the triplet it gives
   2 singly occupied + 1 sigma + 2 Fe 3d = 5 occupied orbitals, so one doubly occupied Fe 3d orbital of the ROHF
-  solution starts outside the active space. The paper states this in its SI.
+  solution starts outside the active space.
 * ``rule="electron_count"`` counts the occupied orbitals from the electron count: (10 - n_somo) / 2 doubly
   occupied orbitals, and the empty orbitals fill the rest. For the singlet both rules pick the same orbitals.
 

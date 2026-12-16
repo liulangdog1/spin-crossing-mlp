@@ -156,7 +156,7 @@ the converged point. When the status is not "converged", the best point is only 
 point with the lowest in-seam gradient among those within best_gap_tol_ha of the seam"; it is NOT
 a converged MECP. best_gap_tol_ha default = 0.5 kcal/mol. |g_in| = 2-norm of the in-seam gradient
 T g_mean. Ranking uses |g_in| and not |g_eff|: with the factor 140, the gap part of g_eff at a
-0.5 kcal/mol gap is about 20 kcal/mol/A for |dF| = 0.09 Hartree/Bohr, so |g_eff| would rank
+0.5 kcal/mol gap is about 12 kcal/mol/A for |dF| = 0.09 Hartree/Bohr, so |g_eff| would rank
 mostly by the gap again. The result returns BOTH the best point and the last accepted point, and
 "best_is_converged".
 

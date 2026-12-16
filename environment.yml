@@ -1,5 +1,5 @@
-# Conda environment of spin-crossing-mlp, with exact versions. The Python package versions are those of the
-# calculations in the paper.
+# Conda environment of spin-crossing-mlp, with exact versions. PySCF, PySCF-forge and ASE have the versions of the
+# calculations in the paper; numpy and scipy have the versions of the stored reference labels (tests/data).
 # PySCF-forge 1.1.1 has no binary wheel and is compiled during installation; cmake, make, the C and C++ compilers
 # and openblas are needed for that step.
 #

@@ -1,7 +1,7 @@
 """Regression tests against two tPBE labels of the paper (tests/data/reference_labels.json).
 
-These tests run PySCF and PySCF-forge on Fe(CO)5 in def2-SVP. The two start tests take a few minutes each; the
-tPBE label test takes about 15 minutes on 8 cores. Run with:  pytest --run-slow
+These tests run PySCF and PySCF-forge on Fe(CO)5 in def2-SVP. In the test runs of the release, all four slow
+tests together took 11 to 13 minutes on 8 cores. Run with:  pytest --run-slow
 The reference values were computed with 8 threads; other thread counts change the last digits only, so the
 tolerances are 1e-6 Hartree for energies.
 """

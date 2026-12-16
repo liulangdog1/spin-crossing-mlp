@@ -7,7 +7,7 @@ import pytest
 
 def pytest_addoption(parser):
     parser.addoption("--run-slow", action="store_true", default=False,
-                     help="also run the slow PySCF regression tests (about 30 minutes on 8 cores)")
+                     help="also run the slow PySCF regression tests (about 15 minutes on 8 cores)")
 
 
 def pytest_configure(config):

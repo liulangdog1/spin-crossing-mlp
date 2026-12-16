@@ -2,11 +2,11 @@
 
 For an Fe(CO)5-type geometry (1 Fe, 5 C, 5 O; 11 atoms, 55 atom pairs) the descriptor is the vector of the 55
 interatomic distances, sorted within groups of atom pairs. The groups use the roles of the atoms: the leaving
-carbon is the carbon farthest from Fe, the leaving oxygen is the oxygen nearest to it, and the other four C and
+carbon (the C atom of the incoming CO in the paper) is the carbon farthest from Fe, the leaving oxygen is the oxygen nearest to it, and the other four C and
 four O are the spectator ligands. Sorting within groups makes the vector independent of the numbering of
 equivalent atoms.
 
-D_M (SI eq of D_M): with z_k = (d_k - mu_k) / s_k, where mu_k and s_k (s_k >= 1e-3 Angstrom) are the mean and the
+D_M: with z_k = (d_k - mu_k) / s_k, where mu_k and s_k (s_k >= 1e-3 Angstrom) are the mean and the
 standard deviation of distance k over the training geometries,
 
     D_M = sqrt(z^T Sigma^-1 z),     Sigma = 0.9 cov(z) + 0.1 I.

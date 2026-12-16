@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below, and cite the paper it supports."
 title: "spin-crossing-mlp: testing machine-learning potentials at singlet-triplet crossings"
 abstract: >-
-  Core methods for building and testing machine-learning potentials of two spin states near their crossing seam:
+  Core methods for using and testing machine-learning potentials of two spin states near their crossing seam:
   singlet and triplet surfaces from mean and gap models, the (10e,12o) start orbitals and orbital-character check
   for state-specific CASSCF / MC-PDFT (tPBE) labels of Fe(CO)5-type molecules, a trust-region walker for minimum-energy
   crossing points, and the Landau-Zener weight and estimator of the ratio of two seam rates.

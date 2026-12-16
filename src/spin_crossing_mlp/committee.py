@@ -1,6 +1,6 @@
 """Singlet and triplet surfaces from a mean model and a gap model.
 
-The paper fits two quantities separately (its eq 1):
+The paper fits two quantities separately:
 
     E_mean = (E_S + E_T) / 2,      Delta = E_S - E_T,
     E_S = E_mean + Delta / 2,      E_T = E_mean - Delta / 2.
@@ -10,7 +10,7 @@ prediction of a quantity is the mean over its models; the committee spread of th
 deviation of the predicted gaps.
 
 For the rate comparison, further models (the correction models) add a correction to the mean energy and leave
-the gap unchanged; a constant per correction model, z_c, sets the ML energy zero (SI eq of the ML energy zero):
+the gap unchanged; a constant per correction model, z_c, sets the ML energy zero:
 
     E_ML = mean_i(E_mean,i) + mean_c(E_corr,c - z_c).
 

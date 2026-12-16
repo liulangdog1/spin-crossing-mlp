@@ -1,0 +1,27 @@
+name: tests
+
+# The fast tests on every push and pull request. They need numpy and ASE only, not PySCF.
+# The package versions are those of environment.yml.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fast-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          python -m pip install numpy==2.3.5 ase==3.28.0 pytest==9.2.0
+          python -m pip install --no-deps -e .
+      - name: Fast tests
+        run: python -m pytest

@@ -17,6 +17,9 @@ dependencies = ["numpy>=1.26", "ase>=3.22"]
 qm = ["pyscf>=2.6", "pyscf-forge>=1.1"]
 test = ["pytest>=7"]
 
+[project.urls]
+Repository = "https://github.com/liulangdog1/spin-crossing-mlp"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 

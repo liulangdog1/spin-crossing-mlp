@@ -1,4 +1,4 @@
-"""Check of the orbital character of an active space (the `gate` check of the paper).
+"""Check of the orbital character of an active space (the active-space check of the paper; module name `gate`).
 
 A converged CASSCF solution can keep the right number of electrons and orbitals and still have the wrong
 orbitals: for Fe(CO)5-type molecules, diffuse Fe 5d/6d ("Rydberg") or Fe 4d orbitals can replace the CO pi*

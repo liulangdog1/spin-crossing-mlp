@@ -1,6 +1,6 @@
 """Landau-Zener hop weight and the estimator of the rate ratio R = k_ML / k_tPBE.
 
-Definitions (paper eqs 2 and 3; SI section on the rate ratio):
+Definitions:
 
     R = I_ML / I_tPBE,
     I_X = integral dq  delta(Delta_X(q)) phi(g_X(q)) exp(-beta E_mean,X(q)) chi(r),
