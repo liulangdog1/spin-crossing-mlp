@@ -1,5 +1,7 @@
 # spin-crossing-mlp
 
+[![tests](https://github.com/liulangdog1/spin-crossing-mlp/actions/workflows/tests.yml/badge.svg)](https://github.com/liulangdog1/spin-crossing-mlp/actions/workflows/tests.yml)
+
 Methods for testing machine-learned (ML) potentials of two spin states at the crossings they predict:
 reference labels (state-specific CASSCF followed by MC-PDFT), singlet and triplet surfaces from committees of
 mean and gap models, a walker that searches for a minimum-energy crossing point (MECP), the Mahalanobis distance
