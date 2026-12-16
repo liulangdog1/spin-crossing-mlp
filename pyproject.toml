@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spin-crossing-mlp"
+version = "1.0.0"
+description = "Testing machine-learning potentials at singlet-triplet crossings: mean/gap surfaces, CASSCF/tPBE labels, MECP walker and seam-rate ratio"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Yitian Liu" }]
+keywords = ["machine-learning potentials", "spin crossing", "MECP", "MC-PDFT", "nonadiabatic transition-state theory"]
+dependencies = ["numpy>=1.26", "ase>=3.22"]
+
+[project.optional-dependencies]
+qm = ["pyscf>=2.6", "pyscf-forge>=1.1"]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

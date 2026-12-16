@@ -1,0 +1,39 @@
+# Local tool settings
+.claude/
+CLAUDE.md
+.mcp.json
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+id_rsa
+id_ed25519
+.netrc
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Calculation outputs
+*.chk
+*.h5
+*.npz
+walk_ckpt.*
+
+# OS and editors
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

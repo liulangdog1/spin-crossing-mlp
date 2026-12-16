@@ -1,0 +1,27 @@
+# Conda environment of spin-crossing-mlp, with exact versions. The Python package versions are those of the
+# calculations in the paper.
+# PySCF-forge 1.1.1 has no binary wheel and is compiled during installation; cmake, make, the C and C++ compilers
+# and openblas are needed for that step.
+#
+#   conda env create -f environment.yml
+#   conda activate spin-crossing-mlp
+#   pip install --no-deps -e .
+name: spin-crossing-mlp
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.15
+  - pip=26.3.1
+  - cmake=4.5.1
+  - make=4.4.1
+  - c-compiler=2.0.0
+  - cxx-compiler=2.0.0
+  - openblas=0.3.34
+  - pip:
+      - numpy==2.3.5
+      - scipy==1.17.1
+      - h5py==3.16.0
+      - pyscf==2.13.0
+      - pyscf-forge==1.1.1
+      - ase==3.28.0
+      - pytest==9.2.0

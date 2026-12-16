@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the paper it supports."
+title: "spin-crossing-mlp: testing machine-learning potentials at singlet-triplet crossings"
+abstract: >-
+  Core methods for building and testing machine-learning potentials of two spin states near their crossing seam:
+  singlet and triplet surfaces from mean and gap models, the (10e,12o) start orbitals and orbital-character check
+  for state-specific CASSCF / MC-PDFT (tPBE) labels of Fe(CO)5-type molecules, a trust-region walker for minimum-energy
+  crossing points, and the Landau-Zener weight and estimator of the ratio of two seam rates.
+authors:
+  - family-names: Liu
+    given-names: Yitian
+    affiliation: "Department of Chemistry, Brown University"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/liulangdog1/spin-crossing-mlp"
+keywords:
+  - machine-learning potentials
+  - spin crossing
+  - minimum-energy crossing point
+  - MC-PDFT
+  - nonadiabatic transition-state theory
+preferred-citation:
+  type: unpublished
+  title: "Testing Machine-Learning Potentials at the Spin Crossings They Find: CO Binding to Triplet Fe(CO)4"
+  authors:
+    - family-names: Liu
+      given-names: Yitian
+  notes: "Manuscript in preparation."
